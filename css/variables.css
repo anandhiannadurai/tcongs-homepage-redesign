@@ -1,0 +1,39 @@
+/* ========================================
+   TCONGS INFOTECH - DESIGN SYSTEM & THEME
+   ======================================== */
+:root {
+    /* Color Palette */
+    --bg-dark: #04040a;
+    --bg-dark-secondary: #080814;
+    --bg-card: rgba(255, 255, 255, 0.03);
+    --bg-card-hover: rgba(255, 255, 255, 0.07);
+
+    --text-main: #ffffff;
+    --text-sub: rgba(255, 255, 255, 0.72);
+    --text-muted: rgba(255, 255, 255, 0.45);
+
+    --accent-orange: #ff6b35;
+    --accent-purple: #9333ea;
+    --accent-pink: #ec4899;
+    --accent-cyan: #06b6d4;
+    --accent-blue: #3b82f6;
+    --accent-green: #10b981;
+
+    --gradient-primary: linear-gradient(135deg, #ff6b35 0%, #9333ea 100%);
+    --gradient-warm: linear-gradient(135deg, #f97316 0%, #ec4899 100%);
+    --gradient-cool: linear-gradient(135deg, #3b82f6 0%, #9333ea 100%);
+
+    --border-glass: rgba(255, 255, 255, 0.08);
+    --border-hover: rgba(255, 255, 255, 0.18);
+
+    /* Fonts */
+    --font-primary: 'Geologica', 'Inter', -apple-system, sans-serif;
+    --font-body: 'Inter', sans-serif;
+
+    /* Transitions & Radii */
+    --transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    --radius-sm: 8px;
+    --radius-md: 14px;
+    --radius-lg: 20px;
+    --radius-full: 9999px;
+}

@@ -1,0 +1,13 @@
+@import url("css/variables.css");
+@import url("css/base.css");
+@import url("css/components.css");
+@import url("css/layout.css");
+@import url("css/effects.css");
+@import url("css/sections/hero.css");
+@import url("css/sections/services.css");
+@import url("css/sections/stats.css");
+@import url("css/sections/process.css");
+@import url("css/sections/work.css");
+@import url("css/sections/faq.css");
+@import url("css/sections/cta.css");
+@import url("css/responsive.css");
